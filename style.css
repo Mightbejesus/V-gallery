@@ -1,0 +1,157 @@
+#headphone-logo {
+    position: absolute;
+    left: 50%;
+    bottom: 40px;
+    transform: translateX(-50%);
+    opacity: 0.7;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Make V on landing page look clickable and animated */
+#landing h1 {
+    cursor: pointer;
+    transition: transform 0.2s, color 0.2s, text-shadow 0.2s;
+    text-shadow: 0 0 24px rgba(255,255,255,0.3), 0 0 8px rgba(0,0,0,0.2);
+}
+
+#landing h1:hover {
+    transform: scale(1.08) rotate(-2deg);
+    text-shadow: 0 0 32px #e0b000, 0 0 12px rgba(0,0,0,0.3);
+    animation: vibrate 0.3s linear infinite;
+}
+
+@keyframes vibrate {
+    0% { transform: scale(1.08) rotate(-2deg) translateX(0); }
+    20% { transform: scale(1.08) rotate(-2deg) translateX(-2px); }
+    40% { transform: scale(1.08) rotate(-2deg) translateX(2px); }
+    60% { transform: scale(1.08) rotate(-2deg) translateX(-2px); }
+    80% { transform: scale(1.08) rotate(-2deg) translateX(2px); }
+    100% { transform: scale(1.08) rotate(-2deg) translateX(0); }
+}
+
+#gallery-footer {
+    text-align: center;
+    font-size: 1.5rem;
+    font-family: 'Cinzel', serif;
+    font-style: italic;
+    font-weight: bold;
+    margin: 48px auto 24px auto;
+    max-width: 800px;
+    color: var(--text);
+    background: rgba(0,0,0,0.05);
+    padding: 24px 16px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    letter-spacing: 0.05em;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Cinzel', serif;
+    overflow: hidden !important;
+#site-header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Cinzel', serif;
+    z-index: 1001;
+    text-align: center;
+    padding: 0rem 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    font-size: 2.5rem;
+    letter-spacing: 0.1em;
+    transition: opacity 1s;
+}
+
+.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background-color 0.5s, color 0.5s;
+    overflow: hidden;
+}
+
+:root {
+    --bg: black;
+    --text: white;
+}
+
+.light {
+    --bg: white;
+    --text: black;
+}
+
+#landing {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 15rem;
+    background-color: var(--bg);
+    color: var(--text);
+    transition: opacity 1s;
+    font-family: sans-serif;
+}
+
+#theme-toggle {
+    position: absolute;
+    top: 80px;
+    right: 32px;
+    z-index: 1002;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: var(--text);
+}
+
+/* .hidden class for header and other elements */
+.hidden {
+    display: none !important;
+}
+
+
+#gallery {
+    width: 100%;
+    overflow-y: auto;
+    scroll-snap-type: y mandatory;
+    scrollbar-width: none; /* Firefox */
+}
+
+#gallery::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+}
+
+
+
+/* hide page scrollbar */
+html { scrollbar-width: none; } /* Firefox */
+body { -ms-overflow-style: none; } /* IE and Edge */
+body::-webkit-scrollbar, body::-webkit-scrollbar-button { display: none; } /* Chrome */
+/* end hide page scrollbar */
+
+.image-container {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    scroll-snap-align: start;
+    background-color: var(--bg);
+    margin-bottom: 32px;
+}
+
+.image-container img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: opacity 1s ease-in-out;
+}
